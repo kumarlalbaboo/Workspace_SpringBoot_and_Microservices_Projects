@@ -2,7 +2,7 @@ spring:
   application:
     name: Rest-API
   datasource:
-    url: jdbc:mysql://localhost:3306/sbms65
+    url: jdbc:mysql://localhost:3306/restapi
     username: root
     password: password
     driver-class-name: com.mysql.cj.jdbc.Driver
